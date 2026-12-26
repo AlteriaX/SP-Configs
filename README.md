@@ -17,13 +17,6 @@ Copy the file(s) to this location:
 > [!IMPORTANT]
 Set ``DeviceProfiles.ini`` and ``Engine.ini`` to read-only or it'll get deleted.
 
-To enable Ray Tracing, you can add the command below to ``GameUserSettings.ini``
-```
-; Just paste at bottom of file, don't need to set to read-only
-[RayTracing]
-r.RayTracing.EnableinGame=True
-```
-
 **Can't find your GPU? Search [here](https://www.techpowerup.com/gpu-specs/) then open the page for the GPU and look at the relative performance.**<br>
 **You don’t have to follow this and can use a config above or below the recommended one.**
 
